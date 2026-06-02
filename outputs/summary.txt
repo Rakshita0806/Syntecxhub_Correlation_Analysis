@@ -1,0 +1,32 @@
+
+CORRELATION ANALYSIS SUMMARY
+
+Total Numeric Features Analysed: 6
+
+Top 5 Positive Correlations:
+price     area         0.535997
+          bathrooms    0.517545
+          stories      0.420712
+bedrooms  stories      0.408564
+price     parking      0.384394
+dtype: float64
+
+Top 5 Negative Correlations:
+stories    parking     0.045547
+area       stories     0.083996
+bedrooms   parking     0.139270
+area       bedrooms    0.151858
+bathrooms  parking     0.177496
+dtype: float64
+
+Interpretation:
+The heatmap visualizes Pearson correlation coefficients among numerical features.
+Positive values indicate variables that increase together, while negative values
+indicate inverse relationships.
+
+The pairplot (scatter matrix) helps identify trends, clusters, and linear
+relationships between important variables.
+
+The strongest positive correlations suggest features that move together and may
+be useful predictors. Strong negative correlations indicate inverse behaviour
+between variables.
